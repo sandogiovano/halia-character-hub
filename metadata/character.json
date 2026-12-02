@@ -1,0 +1,29 @@
+{
+  "character_name": "Halia",
+  "version": "1.0",
+  "character_type": "fictional_virtual_influencer",
+  "age": 23,
+  "primary_niche": "fashion",
+  "language": "Indonesian",
+  "master_reference": "references/00-master-reference.webp",
+  "approved_references": [
+    "references/01-front-view.png",
+    "references/02-three-quarter-view.png",
+    "references/03-side-profile-v2.png",
+    "references/04-full-body.png",
+    "references/05-expression-sheet.png"
+  ],
+  "identity_features": {
+    "face": "rounded oval with full cheeks",
+    "lips": "naturally full",
+    "nose": "short, relatively low bridge, rounded tip",
+    "eyes": "almond-shaped dark brown",
+    "skin": "warm tan with natural texture",
+    "hair": "short tousled voluminous dark-brown wavy bob"
+  },
+  "signature_colors": [
+    "yellow",
+    "orange"
+  ],
+  "approval_status": "approved_by_owner_in_conversation"
+}

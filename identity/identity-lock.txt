@@ -1,0 +1,26 @@
+HALIA IDENTITY LOCK — V1
+
+PRIMARY ANCHOR:
+references/00-master-reference.webp
+
+PRESERVE:
+- rounded oval face and full cheeks
+- full, naturally plump lips
+- short nose, relatively low bridge, rounded tip
+- almond-shaped dark-brown eyes
+- warm tan skin and natural texture
+- short, tousled, voluminous dark-brown wavy bob
+
+DO NOT:
+- slim or lengthen the face
+- sharpen or raise the nose bridge
+- thin the lips
+- enlarge or round the eyes into a different shape
+- straighten the bob or make it long
+- change the overall facial identity
+
+VARIABLES:
+outfit, accessories, pose, expression, camera angle, lighting, and background.
+
+WORKFLOW:
+Use the master image as the main reference. Use the approved angle references for pose-specific guidance. Reject outputs that materially drift from the master identity.
